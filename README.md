@@ -677,6 +677,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147) - active context management
 - [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](https://arxiv.org/abs/2611.34813)
 - [Revisiting LLMs as Context Engineers](https://arxiv.org/abs/2611.30494) - todo; organize a subtopic around active context management by models
+- [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://arxiv.org/abs/2611.34051)
 
 #### Topic - Audio Reasoning
 
