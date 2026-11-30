@@ -678,6 +678,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](https://arxiv.org/abs/2611.34813)
 - [Revisiting LLMs as Context Engineers](https://arxiv.org/abs/2611.30494) - todo; organize a subtopic around active context management by models
 - [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://arxiv.org/abs/2611.34051)
+- [BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization](https://arxiv.org/abs/2611.24578)
 
 #### Topic - Audio Reasoning
 
