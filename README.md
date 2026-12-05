@@ -683,6 +683,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization](https://arxiv.org/abs/2611.24578)
 - [Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2611.41862)
 - [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706)
+- [Characterizing Latent Reasoning Dynamics in LLMs](https://arxiv.org/abs/2612.02425)
 
 #### Topic - Audio Reasoning
 
