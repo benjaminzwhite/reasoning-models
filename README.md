@@ -686,6 +686,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [Characterizing Latent Reasoning Dynamics in LLMs](https://arxiv.org/abs/2612.02425)
 - [Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds](https://arxiv.org/abs/2611.35460)
 - [NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems](https://arxiv.org/abs/2612.06455)
+- [Proximal Actor-Critic](https://arxiv.org/abs/2612.10857)
 
 #### Topic - Audio Reasoning
 
