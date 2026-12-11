@@ -689,6 +689,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [Proximal Actor-Critic](https://arxiv.org/abs/2612.10857)
 - [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567)
 - [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838)
+- [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://arxiv.org/abs/2612.15230)
 
 #### Topic - Audio Reasoning
 
