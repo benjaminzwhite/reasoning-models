@@ -874,6 +874,7 @@ Start with the first-linked survey.
 
 - [BioProBench: Comprehensive Dataset and Benchmark in Biological Protocol Understanding and Reasoning](https://arxiv.org/abs/2505.07889) - really cool area
 - [BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model](https://arxiv.org/abs/2505.23579)
+- [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](https://arxiv.org/abs/2612.12434)
 
 #### Topic - Other specialized reasoning areas (medical, legal, etc.)
 
