@@ -1062,6 +1062,7 @@ Personal reading notes/papers that gave me some reasoning-related ideas
 - [DeepSeek-V4: a million-token context that agents can actually use](https://huggingface.co/blog/deepseekv4) - nice HuggingFace blog with some of the new architectural features of DeepSeek-V4
 - [Nathan Lambert blog - Frontier post-training recipe review with Finbarr Timbers](https://www.interconnects.ai/p/frontier-post-training-recipe-review) - also has YouTube [https://www.youtube.com/watch?v=sbXEPxIazqY](https://www.youtube.com/watch?v=sbXEPxIazqY)
 - [Anthropic - Making Claude a Chemist](https://www.anthropic.com/research/making-claude-a-chemist)
+- [Introducing Theta - The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
 
 #### Workshops
 
