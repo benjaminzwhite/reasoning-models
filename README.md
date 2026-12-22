@@ -698,6 +698,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](https://arxiv.org/abs/2612.17333)
 - [TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models](https://arxiv.org/abs/2612.09098)
 - [vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://arxiv.org/abs/2612.20556)
+- [Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038) - nice AI for Science
 
 #### Topic - Audio Reasoning
 
