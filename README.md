@@ -700,6 +700,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://arxiv.org/abs/2612.20556)
 - [Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038) - nice AI for Science
 - [OmegaLoop: Towards Scalable Deep Looping in Language Models](https://arxiv.org/abs/2612.35519)
+- [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://arxiv.org/abs/2612.37602)
 
 #### Topic - Audio Reasoning
 
