@@ -702,6 +702,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038) - nice AI for Science
 - [OmegaLoop: Towards Scalable Deep Looping in Language Models](https://arxiv.org/abs/2612.35519)
 - [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://arxiv.org/abs/2612.37602)
+- [Gated and Higher-Rank Delta Learning](https://arxiv.org/abs/2612.38228)
 
 #### Topic - Audio Reasoning
 
