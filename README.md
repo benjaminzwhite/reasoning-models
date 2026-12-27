@@ -703,6 +703,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [OmegaLoop: Towards Scalable Deep Looping in Language Models](https://arxiv.org/abs/2612.35519)
 - [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://arxiv.org/abs/2612.37602)
 - [Gated and Higher-Rank Delta Learning](https://arxiv.org/abs/2612.38228)
+- [Attention Latent Feedback](https://arxiv.org/abs/2611.31154)
 
 #### Topic - Audio Reasoning
 
