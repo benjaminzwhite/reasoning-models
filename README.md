@@ -704,6 +704,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://arxiv.org/abs/2612.37602)
 - [Gated and Higher-Rank Delta Learning](https://arxiv.org/abs/2612.38228)
 - [Attention Latent Feedback](https://arxiv.org/abs/2611.31154)
+- [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082)
 
 #### Topic - Audio Reasoning
 
