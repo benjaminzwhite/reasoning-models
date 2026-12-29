@@ -705,6 +705,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [Gated and Higher-Rank Delta Learning](https://arxiv.org/abs/2612.38228)
 - [Attention Latent Feedback](https://arxiv.org/abs/2611.31154)
 - [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082)
+- [Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome](https://arxiv.org/abs/2612.44391) - see the Codar-Bio-Bench earlier also
 
 #### Topic - Audio Reasoning
 
