@@ -707,6 +707,7 @@ Reading list and comments/short reviews around reasoning models, training techni
 - [Attention Latent Feedback](https://arxiv.org/abs/2611.31154)
 - [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082)
 - [Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome](https://arxiv.org/abs/2612.44391) - see the Codar-Bio-Bench earlier also
+- [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943)
 
 #### Topic - Audio Reasoning
 
